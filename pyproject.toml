@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "serialsathi"
+version = "0.1.0"
+description = "Real-time serial telemetry, anomaly detection and live dashboard for Arduino/ESP32 and other microcontrollers"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Soumit Dhupal" }]
+keywords = ["serial", "uart", "arduino", "esp32", "telemetry", "anomaly-detection", "iot", "embedded"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Scientific/Engineering :: Interface Engine/Protocol Translator",
+]
+dependencies = []
+
+[project.optional-dependencies]
+serial = ["pyserial>=3.5"]
+dev = ["pytest>=7"]
+
+[project.scripts]
+serialsathi = "serialsathi.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/soumitdhupal/serialsathi"
+
+[tool.setuptools.packages.find]
+where = ["src"]
