@@ -1,0 +1,1 @@
+{"flatline_samples":12,"thresholds":{"distance":{"critical_low":6.0,"warn_low":12.0},"gas":{"critical_high":600.0,"warn_high":400.0},"humidity":{"warn_high":85.0,"warn_low":15.0},"temperature":{"critical_high":45.0,"warn_high":38.0},"vibration":{"critical_high":2.5,"warn_high":1.6}},"zscore_min_samples":10,"zscore_threshold":3.5}
